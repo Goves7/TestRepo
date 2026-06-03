@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[<test> --Test--> Started]]>
+    </line>
+    <line>
+      <![CDATA[[TestCase-->addToCartTC-->Started]]]>
+    </line>
+    <line>
+      <![CDATA[[testCase-->addToCartTC-->Successful]]]>
+    </line>
+    <line>
+      <![CDATA[[TestCase-->removeProductFromCartTC-->Started]]]>
+    </line>
+    <line>
+      <![CDATA[[testCase-->removeProductFromCartTC-->Successful]]]>
+    </line>
+    <line>
+      <![CDATA[[TestCase-->buyProductTC-->Started]]]>
+    </line>
+    <line>
+      <![CDATA[[testCase-->buyProductTC-->Successful]]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-06-02T17:25:50 IST" name="Suite" finished-at="2026-06-02T17:27:18 IST" duration-ms="87662">
+    <groups>
+    </groups>
+    <test started-at="2026-06-02T17:25:50 IST" name="Test" finished-at="2026-06-02T17:27:18 IST" duration-ms="87662">
+      <class name="testPackage.TC_RemoveProduct_002_Test">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:testPackage.TC_RemoveProduct_002_Test@557caf28]" started-at="2026-06-02T17:26:19 IST" name="browserSetup" finished-at="2026-06-02T17:26:24 IST" duration-ms="5426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testPackage.TC_RemoveProduct_002_Test@557caf28]" started-at="2026-06-02T17:26:24 IST" name="login" finished-at="2026-06-02T17:26:27 IST" duration-ms="3190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="removeProductFromCartTC()[pri:0, instance:testPackage.TC_RemoveProduct_002_Test@557caf28]" started-at="2026-06-02T17:26:27 IST" name="removeProductFromCartTC" finished-at="2026-06-02T17:26:41 IST" duration-ms="13514" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[[TestCase-->removeProductFromCartTC-->Started]]]>
+            </line>
+            <line>
+              <![CDATA[[testCase-->removeProductFromCartTC-->Successful]]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- removeProductFromCartTC -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:testPackage.TC_RemoveProduct_002_Test@557caf28]" started-at="2026-06-02T17:26:41 IST" name="logout" finished-at="2026-06-02T17:26:42 IST" duration-ms="938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPackage.TC_RemoveProduct_002_Test@557caf28]" started-at="2026-06-02T17:26:42 IST" name="tearDown" finished-at="2026-06-02T17:26:43 IST" duration-ms="758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testPackage.TC_RemoveProduct_002_Test -->
+      <class name="testPackage.TC_AddToCart_001_Test">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:testPackage.TC_AddToCart_001_Test@62379589]" started-at="2026-06-02T17:25:51 IST" name="browserSetup" finished-at="2026-06-02T17:26:09 IST" duration-ms="18203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testPackage.TC_AddToCart_001_Test@62379589]" started-at="2026-06-02T17:26:09 IST" name="login" finished-at="2026-06-02T17:26:13 IST" duration-ms="4595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addToCartTC()[pri:0, instance:testPackage.TC_AddToCart_001_Test@62379589]" started-at="2026-06-02T17:26:13 IST" name="addToCartTC" finished-at="2026-06-02T17:26:17 IST" duration-ms="3614" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[[TestCase-->addToCartTC-->Started]]]>
+            </line>
+            <line>
+              <![CDATA[[testCase-->addToCartTC-->Successful]]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addToCartTC -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:testPackage.TC_AddToCart_001_Test@62379589]" started-at="2026-06-02T17:26:17 IST" name="logout" finished-at="2026-06-02T17:26:18 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPackage.TC_AddToCart_001_Test@62379589]" started-at="2026-06-02T17:26:18 IST" name="tearDown" finished-at="2026-06-02T17:26:19 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testPackage.TC_AddToCart_001_Test -->
+      <class name="testPackage.TC_BuyProduct_003_Test">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:testPackage.TC_BuyProduct_003_Test@408d971b]" started-at="2026-06-02T17:26:43 IST" name="browserSetup" finished-at="2026-06-02T17:26:48 IST" duration-ms="5023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method is-config="true" signature="login()[pri:0, instance:testPackage.TC_BuyProduct_003_Test@408d971b]" started-at="2026-06-02T17:26:48 IST" name="login" finished-at="2026-06-02T17:26:51 IST" duration-ms="2979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="buyProductTC()[pri:0, instance:testPackage.TC_BuyProduct_003_Test@408d971b]" started-at="2026-06-02T17:26:51 IST" name="buyProductTC" finished-at="2026-06-02T17:27:16 IST" duration-ms="24932" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[[TestCase-->buyProductTC-->Started]]]>
+            </line>
+            <line>
+              <![CDATA[[testCase-->buyProductTC-->Successful]]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- buyProductTC -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:testPackage.TC_BuyProduct_003_Test@408d971b]" started-at="2026-06-02T17:27:16 IST" name="logout" finished-at="2026-06-02T17:27:17 IST" duration-ms="1804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testPackage.TC_BuyProduct_003_Test@408d971b]" started-at="2026-06-02T17:27:17 IST" name="tearDown" finished-at="2026-06-02T17:27:18 IST" duration-ms="744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testPackage.TC_BuyProduct_003_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
